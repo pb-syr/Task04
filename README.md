@@ -1,8 +1,8 @@
-# Task 04: Descriptive Statistics and Large Language Models, Phase A, Ground Truth Half
+# Task 04: Descriptive Statistics and Large Language Models, Phase A
 
 ## The question
 
-In my earlier tasks I built systems that compute descriptive statistics three ways and proved they agree down to the edge cases. That gave me something I did not fully appreciate at the time: a trustworthy answer key. This task turns the exercise around. Instead of computing statistics myself, I will hand a small dataset to a large language model and ask it questions in plain language, then check its answers against my own code. Before any of that can happen, I need ground truth I trust completely, because I generated it. This repo holds that ground truth half of Phase A. The baseline question and answer half will be added later.
+In my earlier tasks I built systems that compute descriptive statistics three ways and proved they agree down to the edge cases. This task turns the exercise around. Instead of computing statistics myself, I will hand a small dataset to a large language model and ask it questions in plain language, then check its answers against my own code.  This repo holds that ground truth half of Phase A.
 
 ## The dataset
 
@@ -75,8 +75,8 @@ You need Python 3.12 and, for the Pandas and Polars scripts, the packages in `re
 
 ## What comes next
 
-The second half of Phase A is the baseline factual question and answer probe: the same 14 questions put to a language model, with a prompt and response log scoring every answer against this ground truth. That half will be added to this repo only when I decide to do it.
+The second half of Phase A is the baseline factual question and answer probe: the same 14 questions put to a language model, with a prompt and response log scoring every answer against this ground truth.
 
 ## A note on naming
 
-The assignment file is named Research_Task_04_05.docx and the document itself is titled Research Task 5, while the repo is named Task04 at my direction. This repo currently holds the ground truth half of Phase A only.
+The assignment file is named Research_Task_04_05.docx and the document itself is titled Research Task 5, while the repo is named Task04. 
