@@ -1,0 +1,5 @@
+# Dependencies for pandas_stats.py and polars_stats.py.
+# pure_python_stats.py and compare_datasets.py need only the standard library.
+# Tested with Python 3.12.
+pandas==3.0.6
+polars==2.0.0
