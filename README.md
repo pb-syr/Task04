@@ -76,7 +76,4 @@ You need Python 3.12 and, for the Pandas and Polars scripts, the packages in `re
 ## What comes next
 
 The second half of Phase A is the baseline factual question and answer probe: the same 14 questions put to a language model, with a prompt and response log scoring every answer against this ground truth.
-
-## A note on naming
-
-The assignment file is named Research_Task_04_05.docx and the document itself is titled Research Task 5, while the repo is named Task04. 
+ 
